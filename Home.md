@@ -1,0 +1,30 @@
+### Introduction
+An Haxe Bundle for [Sublime Text 2](http://www.sublimetext.com/2) and [Sublime Text 3](http://www.sublimetext.com/3)
+
+### Features
+
+- Syntax highlighting, auto-completion, [code hints](Features#code-hints)
+- Code [generation](Code generation) / [navigation](Code navigation)
+- Error highlighting / [navigation](Code navigation#error-navigation)
+- **[NME](http://www.nme.io/), [OpenFl](https://github.com/openfl/openfl)** and **[Flambe](http://getflambe.com)** [support](Usage#targeting-nmeopenflflambe)
+- Haxelib [integration](Features#haxelib-integration)
+- [More](Features)
+
+### Installation
+
+- via [Package Control](Installation#sublime-package-control)
+- [Manual installation](Installation#manual-installation)
+
+### Usage
+
+- [Code style](Code style) 
+- [Shortcuts](Usage#shortcuts)
+- [Settings](Usage#settings)
+- [More](Usage) 
+
+### Reviews
+
+- [SublimeText Editor Video Tutorial](http://haxe.org/doc/videos/editors/Sublimetext) 
+- [Haxe workflow with Sublime Text 2, Php & nme examples](http://www.aymericlamboley.fr/blog/haxe-workflow-with-sublime-text-2-php-and-nme-examples/)
+- [Haxe IDE Choices for Mac OS X](http://sambrick.wordpress.com/2012/03/23/haxe-ide-choices-for-mac/)
+- [Haxe + lime + openFL](https://medium.com/programming-ideas-tutorial-and-experience/haxe-lime-openfl-ec9c2784aaa8)
