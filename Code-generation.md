@@ -21,7 +21,8 @@ Argument | Description | Default
 
 ### Generate fields
 Press **ctrl+shift+1** on word to generate variable or method.  
-![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_var.gif) 
+![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_var.gif)  
+![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_func.gif)
 ### Extract local variable
 Select a code inside a method and press **ctrl+shift+1**.  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/extract_var.gif) 
