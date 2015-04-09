@@ -18,9 +18,11 @@ The fields will be generated in this order:
 ```haxe
 private static function fooA():Void {}
 public static function fooB():Void {}
+
 public static var barA:Int;
 public var barB:Int;
 private static var barC:Int;
+
 private function fooC():Void {}
 ```
 
