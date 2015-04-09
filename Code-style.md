@@ -12,15 +12,15 @@ f | Sorted methods
 
 **Example.**
 ```json
-"haxe_fields_order": "VFvf"
+"haxe_fields_order": "Fvf"
 ```
 The fields will be generated in this order:
 ```haxe
-public static var barA:Int;
-private static var barB:Int;
 private static function fooA():Void {}
 public static function fooB():Void {}
-public var barC:Int;
+public static var barA:Int;
+public var barB:Int;
+private static var barC:Int;
 private function fooC():Void {}
 ```
 
@@ -74,3 +74,7 @@ else
 {
     // else
 }
+```
+
+### Blank lines
+Use `haxe_bl_top`, `haxe_bl_property`, `haxe_bl_group`, `haxe_bl_var` and `haxe_bl_method` settings to specify the number of blank lines between code blocks. [More](Usage#settings)
