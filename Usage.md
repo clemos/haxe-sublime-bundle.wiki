@@ -51,16 +51,22 @@ Key | Description
 **haxe_path** | Full path to the Haxe compiler, if not already in your `PATH` (ex:"/usr/bin/haxe" or "C:\Program Files\Haxe\haxe.exe")
 **haxe_library_path** | Full path to the standard lib, overriding `HAXE_LIBRARY_PATH` and `HAXE_STD_PATH` (ex:"/usr/local/haxe/std")
 **haxelib_path** | Full path to Haxelib, if not already in your PATH (ex:"/usr/bin/haxelib" or "C:\Program Files\Haxe\haxelib.exe")
-**haxe_build_server_mode** |  Uses [compilation server](http://haxe.org/manual/completion#compilation-cache-server) for building. (`true` by default)
-**haxe_completion_server_mode** | Uses [compilation server](http://haxe.org/manual/completion#compilation-cache-server) for autocompletion. (`true` by default)
-**haxe_smart_snippets** | Inserts smart snippets based on compiler hints after `(` and `,` (`true` by default)
-**haxe_use_popup** | Show popups instead of smart snippets (requires sublime text 3 build 3070 or higher) (`true` by default)
+**haxe_build_server_mode** |  Uses [compilation server](http://haxe.org/manual/completion#compilation-cache-server) for building
+**haxe_completion_server_mode** | Uses [compilation server](http://haxe.org/manual/completion#compilation-cache-server) for autocompletion
+**haxe_smart_snippets** | Inserts smart snippets based on compiler hints after `(` and `,`
+**haxe_use_popup** | Show popups instead of smart snippets (requires sublime text 3 build 3070 or higher) 
 **haxe_builds** | Adds `hxml` files to your project, and disable `hxml` file scan ([see above](#build-selection--discovery)).
 **haxe_fields_order** | [Class structure](Code style#class-structure) configuration
 **haxe_modifiers_order** | [Modifiers order](Code style#modifiers) configuration
 **haxe_whitespace_style** | [Whitespaces](Code style#spaces) configuration
 **haxe_whitespace_style2** | [Whitespaces](Code style#spaces) configuration
 **haxe_brace_style** | [Brace style](Code style#braces) configuration
-**haxe_use_cache** | Cache haxe classes to speed up plugin initialization (`true` by default)
-**haxe_flambe_target** | Used to store last selected flambe target.
-**haxe_nme_target** | Used to store last selected nme target.
+**haxe_group_property_and_accessors** | Group getter and setter with property
+**haxe_bl_top** | The number of blank lines at the top of the class
+**haxe_bl_property** | The number of blank lines between property, getter and setter
+**haxe_bl_group** | The number of blank lines between groups (e.g. between variables and methods)
+**haxe_bl_var** | The number of blank lines between variables
+**haxe_bl_method** | The number of blank lines between methods
+**haxe_use_cache** | Cache haxe classes to speed up plugin initialization
+**haxe_flambe_target** | Used to store last selected flambe target
+**haxe_nme_target** | Used to store last selected nme target
