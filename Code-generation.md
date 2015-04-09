@@ -26,7 +26,12 @@ Press **ctrl+shift+1** on word to generate variable or method.
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_func.gif)
 
 ### Generate property
+1. Move your cursor on the variable name, press **ctrl+shift+1** to convert variable to property. 
+1. Move your cursor on the property name or declaration, press **ctrl+shift+1** to generate variable. 
+1. Move your cursor on the property name or declaration, press **ctrl+shift+1** to generate getter and setter.  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_prop.gif)  
+If you don't want to group getter and setter with property, you can set `haxe_group_property_and_accessors` setting to `false`.  
+You can change the number of blank lines between property, getter and setter in `haxe_bl_property` setting.  
 
 ### Extract local variable
 Select a code inside a method and press **ctrl+shift+1**.  
