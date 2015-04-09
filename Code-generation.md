@@ -24,9 +24,14 @@ Argument | Description | Default
 Press **ctrl+shift+1** on word to generate variable or method.  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_var.gif)  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_func.gif)
+
+### Generate property
+![](https://github.com/r3a1ay/helper/blob/master/img/haxe/gen_prop.gif)  
+
 ### Extract local variable
 Select a code inside a method and press **ctrl+shift+1**.  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/extract_var.gif) 
+
 ### Code snippets
 Edit your classes (check the cool snippets, like `for`).  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/snippet.png)  
