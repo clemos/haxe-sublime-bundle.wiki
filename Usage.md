@@ -56,6 +56,8 @@ Key | Description
 **haxe_smart_snippets** | Inserts smart snippets based on compiler hints after `(` and `,`
 **haxe_use_popup** | Show popups instead of smart snippets (requires sublime text 3 build 3070 or higher) 
 **haxe_builds** | Adds `hxml` files to your project, and disable `hxml` file scan ([see above](#build-selection--discovery)).
+**haxe_errors_style** | Error highlighting style (`outline`, `fill`, `none`)
+**haxe_errors_gutter_style** | Gutter icon for highlighted error or `none`
 **haxe_fields_order** | [Class structure](Code style#class-structure) configuration
 **haxe_modifiers_order** | [Modifiers order](Code style#modifiers) configuration
 **haxe_whitespace_style** | [Whitespaces](Code style#spaces) configuration
