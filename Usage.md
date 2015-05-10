@@ -31,6 +31,7 @@ To target [flambe](http://getflambe.com), use `.yaml`.
 
 Shortcut | Description
 --- | ---
+**Ctrl+Space** | display haxe completion
 **Ctrl+Shift+B** | either select among multiple builds, automatically generate an hxml file if none exist, or edit the build file if only one build exists
 **Ctrl+Enter** | run the current/selected build
 **Ctrl+I** | press on a qualified class name to shorten it and generate the import statement. Safe to use if the class is already imported
@@ -53,9 +54,10 @@ Key | Description
 **haxelib_path** | Full path to Haxelib, if not already in your PATH (ex:"/usr/bin/haxelib" or "C:\Program Files\Haxe\haxelib.exe")
 **haxe_build_server_mode** |  Uses [compilation server](http://haxe.org/manual/completion#compilation-cache-server) for building
 **haxe_completion_server_mode** | Uses [compilation server](http://haxe.org/manual/completion#compilation-cache-server) for autocompletion
+**haxe_auto_complete** | Display haxe completion while typing
 **haxe_smart_snippets** | Inserts smart snippets based on compiler hints after `(` and `,`
 **haxe_use_popup** | Show popups instead of smart snippets (requires sublime text 3 build 3070 or higher) 
-**haxe_builds** | Adds `hxml` files to your project, and disable `hxml` file scan ([see above](#build-selection--discovery)).
+**haxe_builds** | Adds `hxml` files to your project, and disable `hxml` file scan ([see above](#build-selection--discovery))
 **haxe_errors_style** | Error highlighting style (`outline`, `fill`, `none`)
 **haxe_errors_gutter_style** | Gutter icon for highlighted error or `none`
 **haxe_fields_order** | [Class structure](Code style#class-structure) configuration
