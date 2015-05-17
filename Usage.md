@@ -35,12 +35,13 @@ Shortcut | Description
 **Ctrl+Shift+B** | either select among multiple builds, automatically generate an hxml file if none exist, or edit the build file if only one build exists
 **Ctrl+Enter** | run the current/selected build
 **Ctrl+I** | press on a qualified class name to shorten it and generate the import statement. Safe to use if the class is already imported
-**Ctrl+Shift+H + Ctrl+Shift+C** | create a new class
-**Ctrl+Shift+H + Ctrl+Shift+I** | create a new interface
-**Ctrl+Shift+H + Ctrl+Shift+E** | create a new enum
-**Ctrl+Shift+H + Ctrl+Shift+T** | create a new typedef
-**Ctrl+Shift+H + Ctrl+Shift+O** | [organize imports](Code generation#organize-imports)
-**Ctrl+Shift+H + Ctrl+Shift+P** | show [code hint](Features#code-hints)
+**Ctrl+Shift+H, Ctrl+Shift+A** | create a new abstract
+**Ctrl+Shift+H, Ctrl+Shift+C** | create a new class
+**Ctrl+Shift+H, Ctrl+Shift+I** | create a new interface
+**Ctrl+Shift+H, Ctrl+Shift+E** | create a new enum
+**Ctrl+Shift+H, Ctrl+Shift+T** | create a new typedef
+**Ctrl+Shift+H, Ctrl+Shift+O** | [organize imports](Code generation#organize-imports)
+**Ctrl+Shift+H, Ctrl+Shift+P** | show [code hint](Features#code-hints)
 **Ctrl+<** | [go to definition](Code navigation#goto-definition-haxe) (Haxe 3.1.3+ required) 
 **Ctrl+Shift+F1** | show documentation on cursor (when previously autocompleted) 
 **Ctrl+Shift+1** | [generate code](Code generation) 
@@ -66,6 +67,7 @@ Key | Description
 **haxe_whitespace_style2** | [Whitespaces](Code style#spaces) configuration
 **haxe_brace_style** | [Brace style](Code style#braces) configuration
 **haxe_group_property_and_accessors** | Group getter and setter with property
+**haxe_bl_file_top** | The number of blank lines at the top of the file
 **haxe_bl_top** | The number of blank lines at the top of the class
 **haxe_bl_property** | The number of blank lines between property, getter and setter
 **haxe_bl_group** | The number of blank lines between groups (e.g. between variables and methods)
