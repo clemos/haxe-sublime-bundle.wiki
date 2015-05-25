@@ -5,6 +5,9 @@ Create new types through the sidebar's context menu or command palette.
 ### Implement interface
 Press **ctrl+shift+1** inside class with interface to implement all variables and methods.
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/implement.png) 
+### Override method
+Press **ctrl+shift+1** inside class to override selected method.
+![](https://github.com/r3a1ay/helper/blob/master/img/haxe/override_method.gif) 
 ### Auto import
 Press **ctrl+I** on a qualified class name to shorten it and generate the import statement. Safe to use if the class is already imported.  
 ![](https://github.com/r3a1ay/helper/blob/master/img/haxe/auto_import.gif) 
