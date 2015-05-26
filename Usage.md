@@ -33,6 +33,7 @@ Shortcut | Description
 --- | ---
 **Ctrl+Space** | display haxe completion
 **Ctrl+Alt+Space** | display type completion
+**Ctrl+Shift+Space** | show [code hint](Features#code-hints)
 **Ctrl+Shift+B** | either select among multiple builds, automatically generate an hxml file if none exist, or edit the build file if only one build exists
 **Ctrl+Enter** | run the current/selected build
 **Ctrl+I** | press on a qualified class name to shorten it and generate the import statement. Safe to use if the class is already imported
@@ -42,7 +43,6 @@ Shortcut | Description
 **Ctrl+Shift+H, Ctrl+Shift+E** | create a new enum
 **Ctrl+Shift+H, Ctrl+Shift+T** | create a new typedef
 **Ctrl+Shift+H, Ctrl+Shift+O** | [organize imports](Code generation#organize-imports)
-**Ctrl+Shift+H, Ctrl+Shift+P** | show [code hint](Features#code-hints)
 **Ctrl+<** | [go to definition](Code navigation#goto-definition-haxe) (Haxe 3.1.3+ required) 
 **Ctrl+Shift+F1** | show documentation on cursor (when previously autocompleted) 
 **Ctrl+Shift+1** | [generate code](Code generation) 
