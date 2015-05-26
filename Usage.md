@@ -32,6 +32,7 @@ To target [flambe](http://getflambe.com), use `.yaml`.
 Shortcut | Description
 --- | ---
 **Ctrl+Space** | display haxe completion
+**Ctrl+Alt+Space** | display type completion
 **Ctrl+Shift+B** | either select among multiple builds, automatically generate an hxml file if none exist, or edit the build file if only one build exists
 **Ctrl+Enter** | run the current/selected build
 **Ctrl+I** | press on a qualified class name to shorten it and generate the import statement. Safe to use if the class is already imported
