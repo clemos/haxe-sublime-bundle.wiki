@@ -46,6 +46,7 @@ Shortcut | Description
 **Ctrl+<** | [go to definition](Code navigation#goto-definition-haxe) (Haxe 3.1.3+ required) 
 **Ctrl+Shift+F1** | show documentation on cursor (when previously autocompleted) 
 **Ctrl+Shift+1** | [generate code](Code generation) 
+**Ctrl+Shift+2** | [refactoring](Refactoring) 
 
 ### Settings
 
