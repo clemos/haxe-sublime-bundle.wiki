@@ -34,7 +34,8 @@ Shortcut | Description
 **Ctrl+Space** | display haxe completion
 **Ctrl+Alt+Space** | display type completion
 **Ctrl+Shift+Space** | show [code hint](Features#code-hints)
-**Ctrl+Shift+B** | either select among multiple builds, automatically generate an hxml file if none exist, or edit the build file if only one build exists
+**Ctrl+Shift+B** | either select among multiple builds (current file), automatically generate an hxml file if none exist, or edit the build file if only one build exists
+**Ctrl+Shift+Alt+B** | select build (all opened .hx files)
 **Ctrl+Enter** | run the current/selected build
 **Ctrl+I** | press on a qualified class name to shorten it and generate the import statement. Safe to use if the class is already imported
 **Ctrl+Shift+H, Ctrl+Shift+A** | create a new abstract
