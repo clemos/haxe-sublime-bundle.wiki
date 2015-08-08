@@ -14,6 +14,7 @@ Requires `Sublime Text 3`.
 Requires `Haxe 3.2`.
 
 ### Find usages
+Requires `Haxe 3.2`.
 - save all .hx files  
 - press **ctrl+shift+2** to find usages  
 - press **F4** / **shift+F4** to jump to the reported usage location  
